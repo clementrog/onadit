@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/icon-dark.png">
+  <img src=".github/icon.png" width="112" alt="">
+</picture>
+
 # Onadit
 
 Onadit is a Mac app that keeps the chats you import, and your Claude Code and Codex sessions once you turn on capture, in a searchable archive on your Mac.
